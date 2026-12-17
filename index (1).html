@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kiran F C — Product portfolio</title>
+<meta name="claude:search" content="A one-page product manager portfolio site about Cloud Marketplace commerce. It has a hero with a map of the Marketplace chain, three case studies with step diagrams (agentic Private Offers and Co-sell in Slack, Private Offers and Co-sell from Salesforce and HubSpot, ISV onboarding), other work, an experience timeline, skills and contact. Similar to a personal PM portfolio hosted on GitHub Pages.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0b0b0b);--ink:light-dark(#0b0b0b,#f2f2f2);--mute:light-dark(#555,#a8a8a8);--line:light-dark(#e3e3e3,#262626);--soft:light-dark(#f6f6f6,#151515);--mint:#b8f5d0;--field:light-dark(#b8f5d0,#0b0b0b);--fieldink:light-dark(#0b0b0b,#b8f5d0);--chip:light-dark(#1d6b3d,#8ee6b0)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:"Space Grotesk",system-ui,sans-serif;font-weight:700;line-height:1.1;margin:0}
+h2{font-size:clamp(30px,4.4vw,46px)}h3{font-size:22px;line-height:1.2}
+a{color:inherit}p{margin:0 0 14px;max-width:68ch}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+section{padding:clamp(56px,8vw,96px) 0;border-top:1px solid var(--line)}
+.lede{color:var(--mute);font-size:17.5px;margin-top:14px}
+.confirm{display:inline-block;font:600 12.5px/1.4 Inter,sans-serif;color:var(--chip);border:1.5px dashed currentColor;border-radius:999px;padding:1px 9px;margin-left:4px;vertical-align:1px;white-space:nowrap}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.draft{background:var(--ink);color:var(--bg);font-size:14.5px}
+.draft summary{cursor:pointer;padding:10px clamp(16px,4vw,40px);max-width:1240px;margin:0 auto;min-height:44px;display:flex;align-items:center}
+.draft ol{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px) 16px 56px}
+.draft li{margin-bottom:5px;max-width:90ch}
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:20px;height:60px}
+header .me{font-family:"Space Grotesk";font-weight:700;text-decoration:none;margin-right:auto;white-space:nowrap;display:flex;align-items:center;gap:10px}
+header .me svg{flex:none;display:block}
+nav{display:flex;gap:18px;overflow-x:auto;font-size:15px}
+nav a{text-decoration:none;color:var(--mute);white-space:nowrap;padding:10px 0}
+nav a:hover,nav a:focus-visible{color:var(--ink)}
+</style>
+<header><div class="wrap"><a class="me" href="#top" aria-label="Kiran F C, back to top"><svg viewBox="0 0 100 100" width="32" height="32" aria-hidden="true"><rect width="100" height="100" rx="22" fill="#b8f5d0"/><path fill="#0b0b0b" d="M18.000000000000004 69.96434937611409V30.03565062388592H25.529411764705884V45.89304812834225H26.556149732620323L39.504456327985736 30.03565062388592H49.144385026737964L32.48841354723707 49.71479500891266L49.71479500891266 69.96434937611409H39.78966131907309L26.556149732620323 53.76470588235294H25.529411764705884V69.96434937611409ZM66.59893048128342 70.76292335115865Q59.183600713012474 70.76292335115865 54.848484848484844 66.62745098039215Q50.513368983957214 62.491978609625676 50.513368983957214 54.791443850267385V45.20855614973263Q50.513368983957214 37.50802139037434 54.848484848484844 33.372549019607845Q59.183600713012474 29.23707664884136 66.59893048128342 29.23707664884136Q73.9572192513369 29.23707664884136 77.97860962566844 33.25846702317291Q82.0 37.279857397504465 82.0 44.29590017825312V44.638146167557935H74.58467023172905V44.067736185383254Q74.58467023172905 40.531194295900185 72.61675579322637 38.24955436720143Q70.6488413547237 35.96791443850268 66.59893048128342 35.96791443850268Q62.6060606060606 35.96791443850268 60.32442067736185 38.42067736185383Q58.0427807486631 40.87344028520499 58.0427807486631 45.09447415329769V54.90552584670232Q58.0427807486631 59.06951871657755 60.32442067736185 61.55080213903744Q62.6060606060606 64.03208556149733 66.59893048128342 64.03208556149733Q70.6488413547237 64.03208556149733 72.61675579322637 61.72192513368984Q74.58467023172905 59.411764705882355 74.58467023172905 55.93226381461676V54.90552584670232H82.0V55.70409982174689Q82.0 62.72014260249555 77.97860962566844 66.7415329768271Q73.9572192513369 70.76292335115865 66.59893048128342 70.76292335115865Z"/></svg><span>Kiran F C</span></a><nav><a href="#work">Case studies</a><a href="#other">Other work</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav></div></header>
+
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);border-bottom:1px solid var(--line)}
+.hero .l{background:var(--field);color:var(--fieldink);padding:clamp(40px,7vw,88px) clamp(16px,4vw,56px);display:flex;flex-direction:column;justify-content:center}
+.hero .role{font-weight:600;margin-bottom:16px}
+.hero h1{font-size:clamp(34px,4.6vw,52px);margin-bottom:22px}
+.hero .l p{font-size:17.5px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid currentColor;text-decoration:none;font-weight:600;font-size:15px}
+.btn.pri{background:var(--fieldink);color:var(--field);border-color:var(--fieldink)}
+.hero .r{padding:clamp(32px,5vw,64px) clamp(16px,4vw,48px);display:flex;flex-direction:column;justify-content:center}
+.hero .r h3{font-size:17px;margin-bottom:18px;color:var(--mute);font-weight:500}
+.chain{list-style:none;margin:0;padding:0;position:relative}
+.chain::before{content:"";position:absolute;left:9px;top:10px;bottom:10px;width:2px;background:var(--line)}
+.chain li{position:relative;padding:0 0 14px 34px}
+.chain li::before{content:"";position:absolute;left:3px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--mint);border:2px solid var(--ink)}
+.chain strong{display:block;font-family:"Space Grotesk";font-size:17px;line-height:1.25}
+.chain span{font-size:14px;color:var(--mute)}
+@media(max-width:860px){.hero{grid-template-columns:1fr}}
+</style>
+<div class="hero" id="top">
+  <div class="l">
+    <div class="role">Product Manager · Cloud Marketplaces · Bengaluru</div>
+    <h1>I work on products that help ISVs list and sell on Cloud Marketplaces</h1>
+    <p>I worked seven years at Microsoft in Azure support and as a Partner Technical Advisor. I spent about four and a half years at SaaSify in Partner Success, Product and Chief of Staff roles. I was Billing Platform PM at AppDirect, and contract PM at CONNACT, where I worked on agentic Private Offer and Co-sell workflows.</p>
+    <p>At SaaSify, I created Private Offers myself as a Partner Success Manager. Later, as Product Manager, I implemented them in the product.</p>
+    <div class="btns"><a class="btn pri" href="#work">Read the case studies</a><a class="btn" href="mailto:kiranfc@outlook.com">kiranfc@outlook.com</a><a class="btn" href="https://linkedin.com/in/kiran-f-chapparamani-a72696196">LinkedIn</a></div>
+  </div>
+  <div class="r">
+    <h3>Where I've worked on the Marketplace chain</h3>
+    <ol class="chain">
+      <li><strong>ISV onboarding and listings</strong><span>SaaSify: 70+ ISVs on AWS, Azure and Google Cloud</span></li>
+      <li><strong>Private Offers and channel offers</strong><span>SaaSify: Private Offers, CPPO, MPPO, RPOP</span></li>
+      <li><strong>Metering and add-ons</strong><span>SaaSify: add-ons through metering dimensions in SaaS offers</span></li>
+      <li><strong>Co-sell from the CRM</strong><span>SaaSify: Salesforce Opportunities and HubSpot Deals</span></li>
+      <li><strong>Microsoft Marketplace programmes</strong><span>SaaSify: MACC eligibility, Azure IP Co-sell, PRACR</span></li>
+      <li><strong>Agentic workflows</strong><span>CONNACT: Private Offers, CPPO and Co-sell from Slack</span></li>
+    </ol>
+  </div>
+</div>
+
+<style>
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-bottom:1px solid var(--line)}
+.facts div{padding:28px clamp(16px,3vw,32px);border-right:1px solid var(--line)}
+.facts div:last-child{border-right:0}
+.facts b{display:block;font-family:"Space Grotesk";font-size:clamp(32px,4vw,44px);line-height:1}
+.facts span{font-size:14.5px;color:var(--mute)}
+@media(max-width:760px){.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.facts div:nth-child(2){border-right:0}.facts div:nth-child(-n+2){border-bottom:1px solid var(--line)}}
+</style>
+<div class="facts">
+  <div><b>70+</b><span>ISVs onboarded as Partner Success Manager at SaaSify</span></div>
+  <div><b>3</b><span>Marketplaces: AWS, Microsoft Azure, Google Cloud</span></div>
+  <div><b>63+</b><span>user stories for flow: Private Offers, agentic extensions, CPPO</span></div>
+  <div><b>2</b><span>ACE Awards at Microsoft</span></div>
+</div>
+
+<style>
+.idx{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:32px}
+.idx a{display:block;text-decoration:none;border:1px solid var(--line);border-radius:14px;padding:22px 22px 20px}
+.idx a:hover,.idx a:focus-visible{border-color:var(--ink)}
+.idx .k{font-size:13.5px;color:var(--mute);margin-bottom:8px}
+.idx h3{font-size:20px;margin-bottom:8px}
+.idx p{font-size:15px;color:var(--mute);margin:0}
+.idx .go{display:inline-block;margin-top:12px;font-weight:600;font-size:14.5px;border-bottom:2px solid var(--mint)}
+@media(max-width:900px){.idx{grid-template-columns:1fr}}
+
+.case{padding:64px 0 8px;border-top:1px solid var(--line);margin-top:56px}
+.chead{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,340px);gap:24px 56px;align-items:end}
+.chead h3{font-size:clamp(26px,3.2vw,36px);line-height:1.1}
+.chead .sum{font-size:18px;margin:14px 0 0}
+.meta{display:grid;gap:7px;font-size:14.5px;color:var(--mute);border-left:3px solid var(--mint);padding-left:16px}
+.meta b{color:var(--ink);font-weight:600}
+.cbody{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px 56px;margin-top:36px}
+.cbody .full{grid-column:1/-1}
+.cbody h4{font-size:18px;margin:22px 0 8px}
+.cbody ul{margin:0 0 14px;padding-left:20px;max-width:68ch}.cbody li{margin-bottom:7px}
+.dec{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin-top:6px}
+.dec div{background:var(--soft);border-radius:12px;padding:16px 18px}
+.dec b{display:block;font-family:"Space Grotesk";font-size:16.5px;line-height:1.3;margin-bottom:6px}
+.dec p{font-size:15px;margin:0}
+.learn{border-left:4px solid var(--mint);padding:4px 0 4px 16px;font-size:17px}
+.note{font-size:15px;color:var(--mute)}
+.def{background:var(--soft);border-left:4px solid var(--mint);border-radius:0 12px 12px 0;padding:16px 20px;margin-top:18px;max-width:780px}
+.def b{display:block;font-family:"Space Grotesk";font-size:16.5px;margin-bottom:8px}
+.def ul{margin:0;padding-left:20px;font-size:15px}.def li{margin-bottom:4px}
+@media(max-width:860px){.chead,.cbody{grid-template-columns:1fr}}
+
+.flow{display:flex;flex-wrap:wrap;gap:10px 0;align-items:stretch;margin:8px 0 4px}
+.flow div{flex:1 1 150px;position:relative;padding:14px 26px 14px 14px;background:var(--soft);border-radius:10px;margin-right:14px;font-size:14.5px;line-height:1.35}
+.flow div b{display:block;font-family:"Space Grotesk";font-size:15.5px;margin-bottom:4px}
+.flow div:not(:last-child)::after{content:"→";position:absolute;right:-13px;top:50%;transform:translateY(-50%);font-weight:700;color:var(--mute);background:var(--bg);width:16px;text-align:center}
+.flow .hl{background:var(--mint);color:#0b0b0b}
+.flow+.flow{margin-top:12px}
+
+.zones{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.8fr) minmax(0,1.3fr);border:1.5px solid var(--ink);border-radius:14px;overflow:hidden;margin:8px 0 6px}
+.zones>div{padding:20px 20px 18px}
+.zones .gate{background:var(--mint);color:#0b0b0b;border-inline:1.5px solid var(--ink)}
+.zones small{display:block;font-size:13px;color:var(--mute);margin-bottom:4px}
+.zones .gate small{color:#2b4d38}
+.zones h4{font-size:19px;margin-bottom:10px}
+.zones ul{margin:0;padding-left:18px;font-size:14.5px}.zones li{margin-bottom:5px}
+@media(max-width:760px){.zones{grid-template-columns:1fr}.zones .gate{border-inline:0;border-block:1.5px solid var(--ink)}}
+</style>
+<section id="work"><div class="wrap">
+  <h2>Case studies</h2>
+  <p class="lede">These describe what I did and the decisions we made. Results weren't formally tracked in these roles, so every figure here is my own estimate and is marked as one.</p>
+  <div class="idx">
+    <a href="#agentic"><div class="k">CONNACT · AI automation</div><h3>Agentic Private Offers and Co-sell from Slack</h3><p>An agent prepares and executes AWS Marketplace work, with one confirmation step before anything is submitted.</p><span class="go">Read case study</span></a>
+    <a href="#crm"><div class="k">SaaSify · CRM</div><h3>Private Offers and Co-sell against Salesforce and HubSpot</h3><p>From creating offers by hand to implementing them in the product.</p><span class="go">Read case study</span></a>
+    <a href="#onboarding"><div class="k">SaaSify · Partner Success</div><h3>Onboarding 70+ ISVs onto three Marketplaces</h3><p>Listings, eligibility programmes and the step-by-step onboarding that followed.</p><span class="go">Read case study</span></a>
+  </div>
+
+  <article class="case" id="agentic">
+    <div class="chead">
+      <div><h3>Agentic Private Offers, CPPO and Co-sell, run from Slack</h3><p class="sum">flow syncs Salesforce and HubSpot with AWS Marketplace to prepare and execute Private Offer, CPPO and ACE Co-sell workflows. Users work in Slack and never inside their CRM.</p></div>
+      <div class="meta"><div><b>Company</b> CONNACT, product: flow</div><div><b>Role</b> Product Manager (contract), Dec 2025 – Jun 2026</div><div><b>Systems</b> Slack, Salesforce, HubSpot, AWS Marketplace, AWS ACE, AWS's MCP server for Co-sell</div><div><b>Led by</b> The agentic initiative came from the CTO</div></div>
+    </div>
+    <div class="cbody">
+      <div class="full">
+        <h4>The goal</h4>
+        <p>flow had to be truly agentic, not just assisted. That means it prepares and executes the work with as little human intervention as possible.</p>
+        <h4>The two-zone autonomy model</h4>
+        <div class="zones">
+          <div><small>Zone 1, autonomous</small><h4>Preparation</h4><ul><li>Uses the CRM data</li><li>Applies per-product offer defaults and pricing rules</li><li>Prepares the Private Offer, CPPO or Co-sell work</li></ul></div>
+          <div class="gate"><small>The gate</small><h4>One pre-flight confirmation card</h4><ul><li>The user confirms before execution</li></ul></div>
+          <div><small>Zone 2, autonomous</small><h4>Execution</h4><ul><li>Runs on its own after confirmation</li></ul></div>
+        </div>
+      </div>
+      <div>
+        <h4>What I did</h4>
+        <ul>
+          <li>Took over the Co-sell feature after it was built, and fixed its bugs using my Co-sell domain experience</li>
+          <li>Helped with the two-zone autonomy model</li>
+          <li>Wrote a library of 63+ user stories in four files covering Private Offers (milestone 1 to backlog), agentic extensions and CPPO (ISV phase 1, with channel-partner phase 2 left as placeholders). Each story has one-sentence acceptance criteria, and no two stories overlap</li>
+          <li>Wrote stories PO-64 and PO-65: per-product offer defaults and pricing rules</li>
+          <li>Ran an agentic-maturity evaluation of the story library</li>
+          <li>Built the registration and onboarding page</li>
+          <li>Guardrails on Private Offers, and notifying ISVs when a Private Offer was not accepted</li>
+        </ul>
+        <p class="note">I didn't write the agent's prompts or evaluate its outputs.</p>
+      </div>
+      <div>
+        <h4>What the evaluation found</h4>
+        <p>The story library scored <b>Partially Agentic</b>. The two most critical gaps were feedback loops and the human-approval pattern.</p>
+      </div>
+      <div class="full">
+        <h4>Key decisions</h4>
+        <div class="dec">
+          <div><b>Slack only</b><p>Users never go into their CRM. This was a basic design constraint applied to everything we produced.</p></div>
+          <div><b>Two zones with one gate</b><p>Adopted to resolve the tension between agentic ambition and the need for human oversight.</p></div>
+          <div><b>Per-product offer defaults and pricing rules</b><p>Defined so the agent could create Private Offers on its own.</p></div>
+          <div><b>Co-sell first on the registration page</b><p>The page led with ACE Co-sell and presented Private Offers as coming next.</p></div>
+        </div>
+      </div>
+      <div class="full"><h4>What I learned</h4><p class="learn">Agentic maturity needs real feedback loops and fewer human approvals, not just automation of individual steps.</p></div>
+    </div>
+  </article>
+
+  <article class="case" id="crm">
+    <div class="chead">
+      <div><h3>Private Offers and Co-sell, managed against Salesforce and HubSpot</h3><p class="sum">I created Private Offers and channel offers myself as Partner Success Manager. Then, as Product Manager, I implemented Private Offers, CPPO and MPO in the SaaSify product.</p></div>
+      <div class="meta"><div><b>Company</b> Spektra Systems / SaaSify.ai</div><div><b>Roles</b> Partner Success Manager, then Product Manager</div><div><b>CRMs</b> Salesforce, HubSpot</div><div><b>Marketplaces in the product</b> AWS, Azure, Google Cloud</div></div>
+    </div>
+    <div class="cbody">
+      <div class="full">
+        <h4>How it was managed</h4>
+        <div class="flow">
+          <div><b>Salesforce Opportunity</b>The seller's deal record</div>
+          <div class="hl"><b>Private Offer</b>Created and managed end to end against the Opportunity</div>
+          <div><b>Status and payouts</b>Tracked in Salesforce</div>
+        </div>
+        <div class="flow">
+          <div><b>Salesforce Opportunity or HubSpot Deal</b>The seller's deal record</div>
+          <div class="hl"><b>Co-sell</b>Managed end to end against that record</div>
+        </div>
+      </div>
+      <div>
+        <h4>As Partner Success Manager</h4>
+        <ul>
+          <li>Created Private Offers myself</li>
+          <li>Helped ISVs submit Private Offers, CPPO, MPPO and RPOP to the cloud Marketplaces, with compliance and other details handled</li>
+          <li>Managed Marketplace transactions and the issues that came with them</li>
+          <li>Played an important role in defining pricing and how Private Offers should be structured</li>
+        </ul>
+      </div>
+      <div>
+        <h4>As Product Manager</h4>
+        <ul>
+          <li>Implemented Private Offers, CPPO and MPO in the product</li>
+          <li>Managed Private Offers end to end against Salesforce Opportunities and HubSpot Deals, including offer status and payouts in Salesforce</li>
+          <li>Managed Co-sell against Salesforce Opportunities and HubSpot Deals</li>
+        </ul>
+      </div>
+      <div class="full">
+        <h4>Key decisions</h4>
+        <div class="dec">
+          <div><b>Work from the CRM record sellers already use</b><p>Private Offers and Co-sell were managed against the Salesforce Opportunity or HubSpot Deal, so Marketplace activity stayed tied to the records sellers work from. Private Offer status and payouts were tracked in Salesforce.</p></div>
+          <div><b>Pricing and offer structure first</b><p>As Partner Success Manager I helped define pricing and how Private Offers should be structured. As Product Manager I then implemented Private Offers, CPPO and MPO in the product.</p></div>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <article class="case" id="onboarding">
+    <div class="chead">
+      <div><h3>Onboarding 70+ ISVs onto AWS, Azure and Google Cloud Marketplaces</h3><p class="sum">As Partner Success Manager I was the ISVs' trusted advisor. As Product Manager I was the voice of the customer.</p></div>
+      <div class="meta"><div><b>Company</b> Spektra Systems / SaaSify.ai</div><div><b>Roles</b> Partner Success Manager, then Product Manager</div><div><b>Marketplaces</b> AWS, Azure, Google Cloud</div></div>
+    </div>
+    <div class="cbody">
+      <div class="full">
+        <h4>What the work covered</h4>
+        <div class="flow">
+          <div><b>Step-by-step onboarding</b>Onboarding and listing redesigned into steps</div>
+          <div class="hl"><b>Listing</b>Set up for each ISV</div>
+          <div><b>Published</b>AWS, Azure, Google Cloud</div>
+        </div>
+        <div class="flow">
+          <div><b>Azure offers</b>Made MACC-eligible and Azure IP Co-sell Eligible</div>
+          <div class="hl"><b>PRACR</b>Worked on PRACR, and originated a PRACR submission feature in the product</div>
+          <div><b>Customer commitments</b>Advised ISVs on how Marketplace deals count against them</div>
+        </div>
+        <div class="def"><b>PRACR: Partner Reported Azure Consumed Revenue</b><ul><li>A Microsoft co-sell programme for SaaS partners</li><li>The partner reports the Azure consumption its solution drives at a customer</li><li>Reports are submitted through Partner Center</li><li>Microsoft's sellers are credited for that consumption</li></ul></div>
+      </div>
+      <div>
+        <h4>As Partner Success Manager</h4>
+        <ul>
+          <li>Onboarded 70+ ISVs onto AWS, Azure and Google Cloud Marketplaces</li>
+          <li>Got ISVs' Azure Marketplace offers MACC-eligible and Azure IP Co-sell Eligible</li>
+          <li>Worked on PRACR</li>
+          <li>Advised ISVs on how Marketplace deals count against customer commitments</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Product work</h4>
+        <ul>
+          <li>Redesigned ISV onboarding and listing into step-by-step workflows, cutting ISV onboarding time by an estimated 30%</li>
+          <li>Originated a PRACR submission feature for Microsoft in the SaaSify product</li>
+          <li>Continued getting ISVs' Azure Marketplace offers MACC-eligible and Azure IP Co-sell Eligible</li>
+        </ul>
+      </div>
+    </div>
+  </article>
+</div></section>
+
+<style>
+.more{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 48px;margin-top:28px}
+.more h3{font-size:19px;margin-bottom:6px}.more p{font-size:15.5px;color:var(--mute)}
+@media(max-width:700px){.more{grid-template-columns:1fr}}
+</style>
+<section id="other"><div class="wrap">
+  <h2>Other work</h2>
+  <div class="more">
+    <div><h3>Add-ons through metering dimensions</h3><p>My idea at SaaSify, and it shipped. Many customers asked for add-ons, so I proposed an add-on mechanism that uses the metering dimensions in SaaS offers.</p></div>
+    <div><h3>AWS Partner Central migration AI agent</h3><p>A working prototype, built to demo, of an agent that helps ISVs migrate from the old AWS Partner Central to Partner Central in the AWS console. It runs the migration steps through APIs, inside a web portal.</p></div>
+    <div><h3>Competitive analysis of cloud GTM platforms</h3><p>Compared Tackle, Clazar, Suger, Labra, WorkSpan and SaaSify.</p></div>
+    <div><h3>Billing platform</h3><p>Billing Platform PM at AppDirect.</p></div>
+  </div>
+</div></section>
+
+<style>
+.job{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:8px 40px;padding:26px 0;border-top:1px solid var(--line)}
+.job:first-child{border-top:0}
+.job .when{color:var(--mute);font-size:15px}
+.job h3{font-size:20px;margin-bottom:4px}
+.job .co{font-weight:600;margin-bottom:8px}
+.job ul{margin:0;padding-left:20px;max-width:68ch}.job li{margin-bottom:5px}
+@media(max-width:700px){.job{grid-template-columns:1fr}}
+</style>
+<section id="experience"><div class="wrap">
+  <h2>Experience</h2>
+  <div id="tl" style="margin-top:28px"></div>
+</div></section>
+
+<style>
+.sk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px;margin-top:32px}
+.sk h3{font-size:18px;margin-bottom:12px}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tags span{font-size:14px;border:1px solid var(--line);border-radius:999px;padding:5px 12px}
+@media(max-width:860px){.sk{grid-template-columns:1fr}}
+</style>
+<section id="skills"><div class="wrap">
+  <h2>Skills and credentials</h2>
+  <div class="sk" id="sk"></div>
+</div></section>
+
+<style>
+#contact{background:var(--field);color:var(--fieldink);border-top:0}
+#contact p{font-size:18px}
+.cl{display:grid;gap:8px;margin-top:22px;font-size:17px}
+footer{padding:22px 0;font-size:14px;color:var(--mute)}
+</style>
+<section id="contact"><div class="wrap">
+  <h2>Contact</h2>
+  <p style="margin-top:16px">I'm based in Bengaluru and open to relocating for the right role.</p>
+  <div class="cl"><div>Email: <a href="mailto:kiranfc@outlook.com">kiranfc@outlook.com</a></div><div>LinkedIn: <a href="https://linkedin.com/in/kiran-f-chapparamani-a72696196">linkedin.com/in/kiran-f-chapparamani-a72696196</a></div></div>
+</div></section>
+<footer><div class="wrap">Kiran F Chapparamani · Product Manager</div></footer>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+const jobs=[
+ ['Dec 2025 – Jun 2026','Product Manager (contract)','CONNACT (Salesforce Commerce) · Remote',['Took over the platform’s already-built Co-sell feature and fixed its defects using hands-on Marketplace domain depth; the feature connected to AWS’s MCP server for Co-sell','Worked on AI-assisted workflows that let ISVs create and manage Private Offers and Co-sell end to end from Slack, and helped shape the two-zone autonomy model for the CTO-led AI initiative','Set guardrails on Private Offers and notified ISVs when a Private Offer was not accepted, prompting sellers to act before deals stalled','Owned the roadmap for Salesforce-integrated commerce workflows, translating Operations and Customer Success input into a prioritized automation backlog','Partnered with Operations, CS and Business stakeholders to surface and prioritize 10+ process bottlenecks, sequencing automation work by operational impact rather than request volume; prototyped workflow concepts in Figma and MeDo before build']],
+ ['Jun 2025 – Dec 2025','Chief of Staff, Product Strategy & Ops','Spektra Systems / SaaSify.ai · rehired after AppDirect',['Drove cross-functional alignment on key platform initiatives across Product, Engineering, Customer Success and Business, resolving competing priorities and shortening decision cycles without direct authority','Defined product requirements for AI-assisted onboarding supporting Co-sell and Private Offer motions, helping partners navigate complex Marketplace processes with less manual intervention','Partnered with Design and Engineering to simplify onboarding workflows across Salesforce-integrated commerce, improving task completion and reducing partner drop-off','Owned roadmap planning and prioritization for strategic platform enhancements, sequencing bets that supported Marketplace and ecosystem growth']],
+ ['Oct 2022 – Jan 2025','Product Manager','Spektra Systems / SaaSify.ai',['Implemented Private Offers, CPPO and MPO in the product, alongside Co-sell, listing and pricing workflows across AWS, Azure and Google Cloud Marketplaces','Originated an add-on mechanism using metering dimensions in SaaS offers after repeated customer requests, and it shipped','Packaging spanning subscription, usage-based and private-offer pricing drove an estimated 45% growth in Marketplace-attributed revenue','Managed Private Offers and Co-sell end to end against Salesforce Opportunities and HubSpot Deals, keeping Marketplace activity tied to the CRM records sellers work from; in Salesforce this included Private Offer status and payouts','Redesigned ISV onboarding and listing into step-wise workflows, cutting ISV onboarding time by an estimated 30%','Originated a PRACR (Partner Reported Azure Consumed Revenue) submission feature for Microsoft in the product','Continued getting ISV Azure Marketplace offers MACC-eligible and Azure IP Co-sell Eligible','Acted as the Voice of the Customer for ISVs, bringing the problems behind their requests into roadmap decisions','Used Claude and ChatGPT for research and PRD drafting, cutting requirement turnaround by an estimated 40%']],
+ ['Feb 2021 – Oct 2022','Partner Success Manager (Product Ops)','Spektra Systems / SaaSify.ai',['Trusted Advisor to 70+ ISVs across AWS, Azure and Google Cloud Marketplaces, leading onboarding and enablement and helping them grow their business through the Marketplaces','Created Private Offers and helped ISVs submit Private Offers, CPPO, MPPO and RPOP with compliance details handled; helped define pricing and offer structure, and managed Marketplace transactions and transaction issues','Got ISV Azure Marketplace offers MACC-eligible and Azure IP Co-sell Eligible, and worked on PRACR','Advised ISVs on how Marketplace deals count against customer commitments','Synthesized discovery calls and feedback from 70+ ISVs into structured product recommendations, influencing roadmap prioritization and onboarding and adoption improvements','Served as the product feedback bridge between partners, product teams and business stakeholders, closing the loop between ecosystem signal and roadmap']],
+ ['Jan 2025 – Jun 2025','Product Manager III, Billing Platform','AppDirect (B2B SaaS Commerce) · Pune',['Owned the core billing platform roadmap spanning subscription billing, invoicing, revenue operations and customer self-service, improving subscription lifecycle management for enterprise accounts','Surfaced 15+ friction points through end-to-end workflow analysis across billing, invoicing and subscription management, directly shaping roadmap priorities and improving billing transparency','Defined business requirements and success metrics for billing and subscription lifecycle enhancements, balancing customer impact against operational scalability in a multi-tenant SaaS platform','Partnered with Engineering and Business stakeholders to prioritize billing enhancements, lifting customer self-service adoption and reducing billing-related support load']],
+ ['Mar 2014 – Feb 2021','Support Engineer → Partner Technical Advisor, Azure','Microsoft (Cloud Commerce, Azure) · Bengaluru',['Partner Center Technical Support: helped CSP partners resolve Partner Center API issues','Worked with Enterprise Agreement customers on agreements and billing, handled EA escalations as Partner Technical Advisor, and worked on credit approvals with the relevant teams','Handled Azure quota and capacity requests, and tracked CSAT and support KPIs in Power BI','Technical lead and escalation point for vendor support engineers, and mentored engineers and vendor support staff','Two ACE Awards']],
+ ['Dec 2012 – Feb 2014','Client Tech Support Associate','Dell International Services India Pvt. Ltd · Bangalore',['Delivered technical assistance across hardware and software issues for 500+ US-based customers','Improved internal knowledge base and documentation processes']]
+];
+document.getElementById('tl').innerHTML=jobs.map(([w,r,c,b])=>`<div class="job"><div class="when">${esc(w)}</div><div><h3>${esc(r)}</h3><div class="co">${esc(c)}</div>${b.length?`<ul>${b.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}</div></div>`).join('');
+
+const sk=[
+ ['Marketplace and ecosystem',['Cloud Marketplaces (AWS, Azure, GCP)','Marketplace Listings','Private Offers','CPPO / MPPO / RPOP','Co-sell (AWS, Microsoft)','Metering Dimensions and Add-ons','MACC Eligibility','Azure IP Co-sell','PRACR','ISV and Partner Onboarding']],
+ ['Product',['Product Strategy and Roadmapping','Customer Discovery','Packaging and Pricing','Subscription and Usage-Based Billing','Stakeholder Management','Cross-Functional Leadership']],
+ ['CRM and integrations',['Salesforce (Opportunities)','HubSpot (Deals)','Partner Center APIs','Multi-Tenant B2B SaaS']],
+ ['Applied AI',['AI-assisted Private Offer and Co-sell workflows via Slack','AI in PM practice for research and PRD drafting (Claude, ChatGPT)','Rapid prototyping (Figma, MeDo)']],
+ ['Tools',['Figma','Azure DevOps','Jira','Confluence','Linear','Power BI','Microsoft Clarity']],
+ ['Certifications and education',['AZ-900 (Azure Fundamentals)','SC-900 (Security, Compliance and Identity Fundamentals)','B.E. Computer Science, GM Institute of Technology']]
+];
+document.getElementById('sk').innerHTML=sk.map(([h,t])=>`<div><h3>${esc(h)}</h3><div class="tags">${t.map(x=>`<span>${esc(x)}</span>`).join('')}</div></div>`).join('');
+}
+</script>
+</body>
+</html>
